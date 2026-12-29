@@ -1,128 +1,94 @@
-<div align="center">
+<a href="https://0xgokkull.vercel.app"><img src="assets/hero.svg" width="100%" alt="Gokul Priyan" /></a>
 
-<pre>
- ██████╗  ██╗  ██╗  ██████╗   ██████╗  ██╗  ██╗ ██╗  ██╗ ██╗   ██╗ ██╗      ██╗     
-██╔═████╗ ╚██╗██╔╝ ██╔════╝  ██╔═══██  ██║ ██╔╝ ██║ ██╔╝ ██║   ██║ ██║      ██║     
-██║██╔██║  ╚███╔╝  ██║  ███╗ ██║   ██╗ █████╔╝  █████╔╝  ██║   ██║ ██║      ██║     
-████╔╝██║  ██╔██╗  ██║   ██║ ██║   ██║ ██╔═██╗  ██╔═██╗  ██║   ██║ ██║      ██║     
-╚██████╔╝ ██╔╝ ██╗ ╚██████╔╝ ╚██████╔╝ ██║  ██╗ ██║  ██╗ ╚██████╔╝ ███████╗ ███████╗
- ╚═════╝  ╚═╝  ╚═╝  ╚═════╝   ╚═════╝  ╚═╝  ╚═╝ ╚═╝  ╚═╝  ╚═════╝  ╚══════╝ ╚══════╝
-</pre>
+<h3 align="center">Blockchain and full-stack developer in Chennai</h3>
 
-</div>
+<p align="center">
+  I build decentralized apps, developer tools and interfaces that people actually use.
+  <br /><br />
+  <a href="https://0xgokkull.vercel.app"><b>Portfolio</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/gokkull-s"><b>LinkedIn</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/0xgokkull"><b>X</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="https://www.youtube.com/@0xgokkull"><b>YouTube</b></a> &nbsp;&nbsp;&nbsp;
+  <a href="mailto:gokkull04@gmail.com"><b>Email</b></a>
+</p>
 
+## Recent work
 
-<div align="center">
-  <h3>Exploring technology, building solutions, and aiming to be <b>Plus Ultra</b>!</h3>
-  
-  <img src="https://komarev.com/ghpvc/?username=gokkull-15&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hazri-passbook.vercel.app"><img src="assets/hazri.jpg" width="100%" alt="Hazri's first screen: a large yellow microphone button with Hindi instructions" /></a>
+      <h3>Hazri</h3>
+      <p>A voice-only wage passbook for India's daily-wage workers. Speak your day in Hindi, Marathi or Bhojpuri and hear what each contractor owes you.</p>
+      <p><a href="https://hazri-passbook.vercel.app">Open Hazri</a> or <a href="https://github.com/0xgokkull/hazri">read the code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://vitalis-rhythm.vercel.app"><img src="assets/vitalis.jpg" width="100%" alt="Vitalis home page with a 24-hour dial" /></a>
+      <h3>Vitalis</h3>
+      <p>Turns Fitbit data into one 24-hour dial of sleep, heart and movement, with an AI coach that answers from your own numbers.</p>
+      <p><a href="https://vitalis-rhythm.vercel.app">Open Vitalis</a> or <a href="https://github.com/0xgokkull/vitalis">read the code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://spike-paypal.vercel.app"><img src="assets/spike.jpg" width="100%" alt="Spike's resolution center, showing the dispute queue" /></a>
+      <h3>Spike</h3>
+      <p>An AI agent that resolves PayPal refunds and disputes within limits the seller sets, and asks before anything bigger. Runs on the PayPal sandbox.</p>
+      <p><a href="https://spike-paypal.vercel.app">Open Spike</a> or <a href="https://github.com/0xgokkull/spike">read the code</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://a-gentpay.vercel.app"><img src="assets/agentpay.jpg" width="100%" alt="AgentPay home page with an agent treasury dashboard" /></a>
+      <h3>AgentPay</h3>
+      <p>A treasury for AI agents on Polkadot, with spending policies, yield routing and an NFT receipt for every payment.</p>
+      <p><a href="https://a-gentpay.vercel.app">Open AgentPay</a> or <a href="https://github.com/0xgokkull/AgentPay">read the code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://repli-fi.vercel.app"><img src="assets/replifi.jpg" width="100%" alt="RepliFi overview with recent on-chain snapshots" /></a>
+      <h3>RepliFi</h3>
+      <p>A time machine for smart contracts. It archives source and builds to IPFS and anchors the proof on Base Sepolia.</p>
+      <p><a href="https://repli-fi.vercel.app">Open RepliFi</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://rhythm-autopilot.vercel.app"><img src="assets/rhythm.jpg" width="100%" alt="Rhythm home page: Money on Autopilot" /></a>
+      <h3>Rhythm</h3>
+      <p>Splits every deposit into savings, bills and spending by rules you set once. Contracts are live on Flow EVM testnet.</p>
+      <p><a href="https://rhythm-autopilot.vercel.app">Open Rhythm</a> or <a href="https://github.com/0xgokkull/Rhythm">read the code</a></p>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header&text=Welcome%20to%20my%20Profile&fontSize=30&fontColor=fff" alt="Header" />
-</div>
+## For developers
 
----
+- [**Redis-lite**](https://github.com/0xgokkull/Redis-lite): a key-value database in Rust that speaks RESP over TCP, with concurrent clients, snapshots and backup/restore.
+- [**ipfs-pinata-toolkit**](https://www.npmjs.com/package/ipfs-pinata-toolkit): an npm package that pins data to IPFS through Pinata in one function call.
+- [**Alith**](https://github.com/0xLazAI/alith/pulls?q=is%3Apr+author%3A0xgokkull+is%3Amerged): 18 merged pull requests to LazAI's agent framework, including Pinecone support, a CrewAI integration and Rust examples.
 
-## <div align="center">About Me</div>
+## Hackathon wins
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Problem+Solver;Tech+Enthusiast;Hackathon+Warrior;Always+Learning+%26+Growing" alt="Typing SVG" />
-</div>
+- [**FirM**](https://devfolio.co/projects/aipowered-emergency-response-and-fir-management-3f74): decentralized police report (FIR) management with an AI agent.
+- [**TNKun**](https://github.com/0xgokkull/advaya): blockchain authentication with Anon Aadhaar and IPFS.
+- [**DevMa**](https://github.com/0xgokkull/devma-v1): Devfolio and Luma combined into one decentralized platform.
+- [**SatoshiScript**](https://satoshi-script.vercel.app): converts Solidity contracts to Clarity.
 
-<br>
+## Experience
 
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=0xgokkull&theme=radical" alt="Profile Summary" />
-</div>
+| Role | Where | When |
+| :--- | :--- | :--- |
+| Junior Software Engineer | Medzen Innovations | Mar 2026 to now |
+| Developer Ambassador | LazAI | Aug to Dec 2025 |
+| Software Development Intern | SecureDapp | Dec 2024 to Aug 2025 |
+| SDK Tester | Okto | Feb 2025 |
 
----
+## Stack
 
-## <div align="center">Tech Arsenal</div>
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,fastapi,python,rust,solidity,postgres,mongodb,supabase,firebase,aws&theme=dark" alt="TypeScript, React, Next.js, Node.js, FastAPI, Python, Rust, Solidity, PostgreSQL, MongoDB, Supabase, Firebase and AWS" />
 
-<div align="center">
-  
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,python,django&theme=dark" />
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=mongodb,firebase,azure,graphql,tailwind,materialui,solidity,git&theme=dark" />
+<br /><br />
 
-  <br><br>
-  
-  ### **Frontend Mastery**
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-Material_UI-0081CB?style=for-the-badge&logo=mui&logoColor=white&logoWidth=20" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=0xgokkull&bg_color=0A1A3F&color=C9D3EA&line=FFC83D&point=FFFFFF&area=true&area_color=FFC83D&hide_border=true&hide_title=true&radius=14" width="100%" alt="Gokul's GitHub contributions over the last month" />
 
-  ### **Backend Power**
-  <img src="https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-Django-092E20?style=for-the-badge&logo=django&logoColor=white&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white&logoWidth=20" />
+## Have something to build?
 
-  ### **Database & Cloud**
-  <img src="https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black&logoWidth=20" />
-  <img src="https://img.shields.io/badge/-Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white&logoWidth=20" />
-
-  ### **Blockchain & Web3**
-  <img src="https://img.shields.io/badge/-Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white&logoWidth=20" />
-
-</div>
-
----
-
-## <div align="center">GitHub Analytics</div>
-
-<div align="center">
-  
-  <br>
-  
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=0xgokkull&bg_color=0D1117&color=F85D7F&line=F85D7F&point=FFFFFF&area=true&hide_border=true&border_radius=15" alt="Activity Graph" width="800" />
-</div>
-
----
-
-## <div align="center">Let's Connect!</div>
-
-<div align="center">
-  <h3>Ready to collaborate? Let's build something amazing together!</h3>
-  
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <a href="mailto:gokkull04@gmail.com">
-          <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&logoWidth=20" alt="Email" />
-        </a>
-        <br><br>
-        <p><strong>Drop me an email</strong><br>gokkull04@gmail.com</p>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://www.linkedin.com/in/gokkull-s">
-          <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&logoWidth=20" alt="LinkedIn" />
-        </a>
-        <br><br>
-        <p><strong>Connect professionally & Netword</strong><br></p>
-      </td>
-      <td align="center" width="33%">
-        <a href="https://x.com/0xgokkull">
-          <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&logoWidth=20" alt="Twitter" />
-        </a>
-        <br><br>
-        <p><strong>Follow my journey & Insights</strong><br></p>
-      </td>
-    </tr>
-  </table>
-
-  <br>
-  
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Thanks+for+visiting!;Let's+build+the+future+together!;Always+open+to+new+opportunities!" alt="Thanks" />
-
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&text=Plus%20Ultra!&fontSize=30&fontColor=fff" alt="Footer" />
-</div>
+Write to me at [gokkull04@gmail.com](mailto:gokkull04@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/gokkull-s).
