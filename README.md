@@ -8,8 +8,7 @@
   <a href="https://0xgokkull.vercel.app"><b>Portfolio</b></a> &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/gokkull-s"><b>LinkedIn</b></a> &nbsp;&nbsp;&nbsp;
   <a href="https://x.com/0xgokkull"><b>X</b></a> &nbsp;&nbsp;&nbsp;
-  <a href="https://www.youtube.com/@0xgokkull"><b>YouTube</b></a> &nbsp;&nbsp;&nbsp;
-  <a href="mailto:gokkull04@gmail.com"><b>Email</b></a>
+  <a href="https://www.youtube.com/@0xgokkull"><b>YouTube</b></a>
 </p>
 
 ## Recent work
@@ -91,4 +90,4 @@
 
 ## Have something to build?
 
-Write to me at [gokkull04@gmail.com](mailto:gokkull04@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/gokkull-s).
+Message me on [LinkedIn](https://www.linkedin.com/in/gokkull-s) or [X](https://x.com/0xgokkull).
